@@ -23,7 +23,7 @@ The pipeline evaluates whether a black-box adversary can determine which patient
 | `mia_advanced_attacks.png` | All 7 attacks AUC comparison, RF feature importance |
 | `mia_sponsor_feedback_experiments.png` | Experiment A and B results |
 | `mia_experiment_c_bottleneck.png` | Experiment C bottleneck sensitivity charts |
-| `Group66_Del4.pdf` | Final project report |
+| `Group66_Del4 (https://drive.google.com/file/d/1Q678TVzvxBPs8Y3hYSyWdrWn8Er6o100/view?usp=drive_link).pdf` | Final project report |
 
 ---
 
